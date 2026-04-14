@@ -40,4 +40,8 @@ http://localhost:3000
 - src/routes: configuración de rutas
 
 ## Autor
+<<<<<<< HEAD
 Luciano Favreau
+=======
+Luciano Favreau
+>>>>>>> 06c204e93825185322808bd8e2662cdd762e0adf
