@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/s5_lucianofavreau/static/css/main.8fe5f687.css",
+    "main.js": "/s5_lucianofavreau/static/js/main.a88253ec.js",
+    "index.html": "/s5_lucianofavreau/index.html",
+    "main.8fe5f687.css.map": "/s5_lucianofavreau/static/css/main.8fe5f687.css.map",
+    "main.a88253ec.js.map": "/s5_lucianofavreau/static/js/main.a88253ec.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8fe5f687.css",
+    "static/js/main.a88253ec.js"
+  ]
+}
